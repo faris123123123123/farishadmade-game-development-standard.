@@ -105,4 +105,3 @@ See `LICENSES/` and `docs/licensing.md`. The FARISHADMADE name and logo are not 
 ## Disclaimer
 
 FGDS is an independently maintained community-oriented framework. It is not an official standard issued by ISO, IEEE, W3C, a game-engine vendor, a platform holder, or a regulatory authority. Referencing an external standard does not imply certification or compliance with it.
-# farishadmade-game-development-standard.
